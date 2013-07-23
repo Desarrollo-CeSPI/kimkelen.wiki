@@ -2,7 +2,7 @@ Kimkëlen es un sistema de gestión integrada de colegios secundarios realizado 
 El sistema permite personalización a través de comportamientos o behaviors.
 Entre las muchas funcionalidades que provee el sistema se destacan:
  
-- Definir formas de evaluación según lo resuelva el colegio
+- Definición de formas de evaluación según lo resuelva el colegio
 - Manejo de registros de alumnos, docentes y tutores 
 - Seguimiento de inasistencias
 - Manejo de sanciones disciplinarias
