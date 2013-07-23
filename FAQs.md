@@ -12,12 +12,13 @@ materias organizadas por año lectivo. Sobre la materia en cuestión hacer click
 aparece solo si el usuario actual pertenece al grupo Administradores/Simil administrador). Allí se podrá
 efectuar una edición personalizada de las notas del alumno pudiendo cambiar los resultados obtenidos.
 
--Un alumno debe cambiarse de una división a otra a mitad del ciclo lectivo. La acción de borrado dice que no es posible ya que se perderán las calificaciones y inasistencias que el alumno ya posee cargadas. ¿Qué debo hacer?
-Utilizar la accion Mover alumnos a otra división. Esta acción moverá al alumno a otra división del mismo año
-lectivo, mismo año de la carrera y orientación conservando la historia del mismo hasta el momento.
+- Q: Un alumno debe cambiarse de una división a otra a mitad del ciclo lectivo. La acción de borrado dice que no es posible ya que se perderán las calificaciones y inasistencias que el alumno ya posee cargadas. ¿Qué debo hacer?
 
-- En la institución existen materias que tienen dentro que no son optativas. La nota del alumno en la materia que agrupa será la unión de las materias que tiene dentro. ¿Se puede reflejar este tipo de comportamiento en el sistema?
-La situación planteada no está disponible en la implementación actual del sistema, pero
+A: Utilizar la accion Mover alumnos a otra división. Esta acción moverá al alumno a otra división del mismo año lectivo, mismo año de la carrera y orientación conservando la historia del mismo hasta el momento.
+
+- Q: En la institución existen materias que tienen dentro que no son optativas. La nota del alumno en la materia que agrupa será la unión de las materias que tiene dentro. ¿Se puede reflejar este tipo de comportamiento en el sistema?
+
+A: La situación planteada no está disponible en la implementación actual del sistema, pero
 puede imitarse de la siguente manera:
 Dada la materia M
 que se compone de:
@@ -30,9 +31,7 @@ este caso tenga como Nombre:
 M : (X, Y, Z)
 y luego en cada trimestre se calificará al alumno con la nota de cada una de esas materias. Y se trata como una materia más.
 
--¿Cuando comienza un nuevo año lectivo, debo crear de nuevo todas las divisiones?
-No es necesario, existe la acción que automatiza este procedimiento. La misma es accesible desde
-Académica->Listado de años lectivos. Del año lectivo actual, elegir la acción ver carreras y del carrera en cuestión elegir la acción Crear las mismas divisiones que el año pasado. (Tener en cuenta que esta acción debe realizarse luego de haber
-matriculado a los alumnos del año lectivo anterior en el año lectivo actual.)
-El sistema promoverá automáticamente a los alumnos a la division correspondiente del año que les corresponda. Solo se deberán cargar las
-divisiones nuevas del 1er año del Plan de estudios.
+- Q: ¿Cuando comienza un nuevo año lectivo, debo crear de nuevo todas las divisiones?
+
+A: No es necesario, existe la acción que automatiza este procedimiento. La misma es accesible desde
+Académica->Listado de años lectivos. Del año lectivo actual, elegir la acción ver carreras y del carrera en cuestión elegir la acción Crear las mismas divisiones que el año pasado. (Tener en cuenta que esta acción debe realizarse luego de haber matriculado a los alumnos del año lectivo anterior en el año lectivo actual.) El sistema promoverá automáticamente a los alumnos a la division correspondiente del año que les corresponda. Solo se deberán cargar las divisiones nuevas del 1er año del Plan de estudios.
