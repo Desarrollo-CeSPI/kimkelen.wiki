@@ -1,10 +1,10 @@
-- Q: ¿Por qué no aparecen las inasistencias en los boletines si ya están cargadas en el sistema?
+## - Q: ¿Por qué no aparecen las inasistencias en los boletines si ya están cargadas en el sistema?
 
 A: Pruebe cerrando el período actual en el cual está. La acción Cerrar período se encuentra Académica->Años
 lectivos->Listado de años lectivos, sobre el año lectivo actual, acción Periodos, y allí sobre cada período
 definido figurará la acción cerrar (también pueden volver a abrirse si se cierran por error).
 
-- Q: Algunas notas generadas en los boletines, analítico y en el historial de cursadas del alumno no son
+## - Q: Algunas notas generadas en los boletines, analítico y en el historial de cursadas del alumno no son
 correctas. ¿Se pueden corregir?
 
 A: Pruebe editandolas desde el Historial de cursadas del alumno. Para esto dirijase desde el listado de alumnos, click sobre ver detalle del alumno en cuestion, en la pestaña de Historial de cursadas se detallarán todas las
