@@ -1,4 +1,4 @@
-## - Q: ¿Por qué no aparecen las inasistencias en los boletines si ya están cargadas en el sistema?
+### - Q: ¿Por qué no aparecen las inasistencias en los boletines si ya están cargadas en el sistema?
 
 A: Pruebe cerrando el período actual en el cual está. La acción Cerrar período se encuentra Académica->Años
 lectivos->Listado de años lectivos, sobre el año lectivo actual, acción Periodos, y allí sobre cada período
