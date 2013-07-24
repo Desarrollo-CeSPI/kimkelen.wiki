@@ -37,7 +37,7 @@ Académica->Listado de años lectivos. Del año lectivo actual, elegir la acció
 ### Q: ¿Cómo se entiende la lógica de periodos padre?
 
 A: Un cuatrimestre dura, como la palabra lo indica, 4 meses. Este podría tener dentro 2 bimestres que durarán 2 meses cada uno respectivamente. Desde administración->Años lectivos->Periodos se deberían crear entonces los periodos:
-1°Cuatrimestre -> tendrá 2 periodos hijos: 1°B y 2°B
-2°Cuatrimestre -> tendrá 2 periodos hijos: 1°B y 2°B (que serán distintos de los anteriores 2 nombrados)
+- 1°Cuatrimestre : tendrá 2 periodos hijos: 1°B y 2°B
+- 2°Cuatrimestre :  tendrá 2 periodos hijos: 1°B y 2°B (que serán distintos de los anteriores 2 nombrados)
 
 En total deberíamos crear entonces 4 bimestres y 2 cuatrimestres por año lectivo.
