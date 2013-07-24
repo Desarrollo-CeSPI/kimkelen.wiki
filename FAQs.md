@@ -25,6 +25,7 @@ que se compone de:
 - X
 - Y
 - Z
+</br>
 El promedio de esas 3 será el de la materia M. Como las materias que la componen son tres, estaríamos
 hablando de una materia trimestral con tres notas. Se debería crear una materia trimestral con 3 notas en
 este caso tenga como Nombre:
