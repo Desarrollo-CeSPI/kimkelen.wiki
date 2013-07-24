@@ -1,5 +1,3 @@
-# Instalación
-
 ## Editar la configuración de la base de datos
 
 La configuración de la base de datos se realiza por medio de los archivos
