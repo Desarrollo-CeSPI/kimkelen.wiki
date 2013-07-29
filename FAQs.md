@@ -41,3 +41,7 @@ A: Un cuatrimestre dura, como la palabra lo indica, 4 meses. Este podría tener 
 - 2°Cuatrimestre :  tendrá 2 periodos hijos: 1°B y 2°B (que serán distintos de los anteriores 2 nombrados)
 
 En total deberíamos crear entonces 4 bimestres y 2 cuatrimestres por año lectivo.
+
+### Q: ¿Se pueden crear cursos que tengan una sola calificación pero que duren un cuatrimestre?
+
+A: Sí, es posible. Se debe configurar a la materia en la carrera del año lectivo correspondiente como 'Cuatrimestral con un sólo término' y Cantidad de notas: 1
