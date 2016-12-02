@@ -15,7 +15,7 @@ A: Pruebe editandolas desde el Historial de cursadas del alumno. Para esto dirij
 
 A: Utilizar la accion Mover alumnos a otra división. Esta acción moverá al alumno a otra división del mismo año lectivo, mismo año de la carrera y orientación conservando la historia del mismo hasta el momento.
 
-### Q: En la institución existen materias que tienen dentro que no son optativas. La nota del alumno en la materia que agrupa será la unión de las materias que tiene dentro. ¿Se puede reflejar este tipo de comportamiento en el sistema?
+### Q: En la institución existen materias que tienen dentro otras materias que no son optativas. La nota del alumno en la materia que agrupa será la unión de las materias que tiene dentro. ¿Se puede reflejar este tipo de comportamiento en el sistema?
 
 A: La situación planteada no está disponible en la implementación actual del sistema, pero
 puede imitarse de la siguente manera:
@@ -32,10 +32,10 @@ este caso tenga como Nombre:
 M : (X, Y, Z)
 y luego en cada trimestre se calificará al alumno con la nota de cada una de esas materias. Y se trata como una materia más.
 
-### Q: ¿Cuando comienza un nuevo año lectivo, debo crear de nuevo todas las divisiones?
+### Q: Cuando comienza un nuevo año lectivo, ¿debo crear de nuevo todas las divisiones?
 
 A: No es necesario, existe la acción que automatiza este procedimiento. La misma es accesible desde
-Académica->Listado de años lectivos. Del año lectivo actual, elegir la acción ver carreras y del carrera en cuestión elegir la acción Crear las mismas divisiones que el año pasado. (Tener en cuenta que esta acción debe realizarse luego de haber matriculado a los alumnos del año lectivo anterior en el año lectivo actual.) El sistema promoverá automáticamente a los alumnos a la division correspondiente del año que les corresponda. Solo se deberán cargar las divisiones nuevas del 1er año del Plan de estudios.
+Académica->Listado de años lectivos. Del año lectivo actual, elegir la acción ver carreras y del carrera en cuestión elegir la acción Crear las mismas divisiones que el año pasado. (Tener en cuenta que esta acción debe realizarse luego de haber matriculado a los alumnos del año lectivo anterior en el año lectivo actual.) El sistema promoverá automáticamente a los alumnos a la división correspondiente del año que les corresponda. Solo se deberán cargar las divisiones nuevas del 1er año del Plan de estudios.
 
 ### Q: ¿Cómo se entiende la lógica de periodos padre?
 
