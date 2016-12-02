@@ -1,3 +1,6 @@
+### Q: ¿Por qué no aparecen los promedios anuales en los boletines?
+A: Para que aparezcan los promedios anuales en el boletín es condición que el alumno haya aprobado todas las materias del año corriente. Este comportamiento puede modificarse programandolo distinto (desde código) en el sabor del colegio.
+
 ### Q: ¿Por qué no aparecen las inasistencias en los boletines si ya están cargadas en el sistema?
 
 A: Pruebe cerrando el período actual en el cual está. La acción Cerrar período se encuentra Académica->Años
